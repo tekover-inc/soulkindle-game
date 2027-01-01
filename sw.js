@@ -1,9 +1,9 @@
 // Garde le jeu sur le téléphone. Écrit par tools/pack_app.py : chaque version a sa propre réserve.
 // Une nouvelle version se télécharge en arrière-plan et sert à l'ouverture suivante du jeu.
-const CACHE = 'soulkindle-118988e76e';
+const CACHE = 'soulkindle-a94cab0456';
 const FILES = [
  "./",
- "donnees-1d29954e97.bin",
+ "donnees-14869d6c39.bin",
  "godot-33c94cb317.js",
  "icon-180.png",
  "icon-192.png",
